@@ -1,4 +1,4 @@
-(this is a work in progress - will be updated as the process changes)
+(this is a work in progress - will be updated with more details as the process changes and as the process becomes more solidified)
 
 ## Adding a new page
 1. Copy an existing content file in app/content and replace all fields with your data.
